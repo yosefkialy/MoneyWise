@@ -1,0 +1,57 @@
+@import '@fontsource/heebo/400.css';
+@import '@fontsource/heebo/500.css';
+@import '@fontsource/heebo/700.css';
+@import '@fontsource/heebo/800.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  @apply bg-page text-ink;
+}
+
+body {
+  font-feature-settings: 'tnum';
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: embed;
+}
+
+.card {
+  @apply bg-white rounded-2xl shadow-card border border-line;
+}
+
+.btn {
+  @apply inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-sm font-medium transition-colors cursor-pointer select-none;
+}
+
+.btn-primary {
+  @apply btn bg-brand text-white hover:bg-brand-dark;
+}
+
+.btn-ghost {
+  @apply btn text-ink hover:bg-black/5 border border-line bg-white;
+}
+
+.input {
+  @apply w-full rounded-xl border border-line bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand;
+}
+
+.chip {
+  @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-line rounded-full border-2 border-white;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}

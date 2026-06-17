@@ -1,0 +1,42 @@
+// A small, fixed set of categories — fewer categories = clearer trends.
+export const DEFAULT_CATEGORIES = [
+  { id: 'groceries',  name: 'מזון וסופרמרקט',   icon: '🛒', color: '#0E9F6E' },
+  { id: 'dining',     name: 'מסעדות ומשלוחים',  icon: '🍽️', color: '#F59E0B' },
+  { id: 'transport',  name: 'רכב ותחבורה',      icon: '⛽', color: '#3B82F6' },
+  { id: 'health',     name: 'בריאות וטיפוח',    icon: '💊', color: '#14B8A6' },
+  { id: 'fashion',    name: 'אופנה וקניות',     icon: '👕', color: '#EC4899' },
+  { id: 'home',       name: 'בית ומשק בית',     icon: '🏠', color: '#8B5CF6' },
+  { id: 'kids',       name: 'ילדים וחינוך',     icon: '🎓', color: '#06B6D4' },
+  { id: 'leisure',    name: 'פנאי ונופש',       icon: '🎭', color: '#F97316' },
+  { id: 'digital',    name: 'תקשורת ומנויים',   icon: '📱', color: '#6366F1' },
+  { id: 'finance',    name: 'ביטוח ופיננסים',   icon: '🛡️', color: '#64748B' },
+  { id: 'donations',  name: 'תרומות וקהילה',    icon: '🤝', color: '#A3E635' },
+  { id: 'transfers',  name: 'העברות ומזומן',    icon: '💸', color: '#94A3B8' },
+  { id: 'other',      name: 'שונות',            icon: '🔖', color: '#D1D5DB' },
+];
+
+// Mapping of CAL's "sector" to our category — used only as a safety net when there's no merchant rule.
+export const ISSUER_SECTOR_MAP = {
+  'מזון ומשקאות': 'groceries',
+  'מסעדות': 'dining',
+  'אנרגיה': 'transport',
+  'תחבורה': 'transport',
+  'רכב': 'transport',
+  'דלק': 'transport',
+  'אופנה': 'fashion',
+  'טיפוח ויופי': 'health',
+  'רפואה ובריאות': 'health',
+  'ריהוט ובית': 'home',
+  'ציוד ומשרד': 'home',
+  'תעשיה ומכירות': 'home',
+  'ילדים': 'kids',
+  'חינוך': 'kids',
+  'תיירות': 'leisure',
+  'בידור': 'leisure',
+  'ספורט': 'leisure',
+  'משחקי מזל': 'leisure',
+  'תקשורת ומחשבים': 'digital',
+  'ביטוח ופיננסים': 'finance',
+  'עמותות ותרומות': 'donations',
+  'שונות': 'other',
+};

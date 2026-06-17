@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Personal financial data — never commit
+data/db.json
+data/backups/
+
+# Build output
+client/dist/
+client/tsconfig.tsbuildinfo
+
+# Local Claude Code settings (may contain personal paths)
+.claude/settings.local.json
+
+# macOS
+.DS_Store
